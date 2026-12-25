@@ -65,7 +65,7 @@ data class DailyHabitStats(
 @Serializable
 data class AppBackup(
     val schemaVersion: Int = 1,
-    val app: String = BACKUP_APP_ID,
+    val app: String = ProgressRepository.BACKUP_APP_ID,
     val exportedAt: String = "",
     val progress: Map<String, String> = emptyMap(),
     val favorites: List<String> = emptyList(),

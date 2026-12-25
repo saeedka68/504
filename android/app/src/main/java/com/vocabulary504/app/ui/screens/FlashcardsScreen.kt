@@ -177,7 +177,7 @@ fun FlashcardsScreen(
                 Text(
                     text = "${toPersianDigits(stats.known)} از ${toPersianDigits(stats.total)} یاد گرفته",
                     style = MaterialTheme.typography.bodySmall,
-                    color = Color.White.copy(alpha = 0.85)
+                    color = Color.White.copy(alpha = 0.85f)
                 )
                 if (currentWord != null && !isComplete) {
                     Text(
@@ -187,7 +187,7 @@ fun FlashcardsScreen(
                             "کارت ${toPersianDigits(currentIndex + 1)} از ${toPersianDigits(deck.size)}"
                         },
                         style = MaterialTheme.typography.bodySmall,
-                        color = Color.White.copy(alpha = 0.9)
+                        color = Color.White.copy(alpha = 0.9f)
                     )
                 }
             }

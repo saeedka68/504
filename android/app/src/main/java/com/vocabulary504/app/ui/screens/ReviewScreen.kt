@@ -189,7 +189,7 @@ fun ReviewScreen(
                 Text(
                     text = "هر لغت پس از ۳ پاسخ درست در ۳ روز مختلف از جعبه خارج می‌شود.",
                     style = MaterialTheme.typography.bodySmall,
-                    color = Color.White.copy(alpha = 0.85),
+                    color = Color.White.copy(alpha = 0.85f),
                     modifier = Modifier.padding(bottom = 10.dp)
                 )
 
