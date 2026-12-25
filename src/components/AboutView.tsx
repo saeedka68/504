@@ -1,4 +1,5 @@
-import { ArrowRight, BookOpen, ExternalLink, Send } from 'lucide-react';
+import { ArrowRight, ExternalLink, Send } from 'lucide-react';
+import appLogo from '../assets/images/vocabulary_504_logo_1798215719160.jpg';
 import { toPersianDigits } from '../utils/text';
 
 interface AboutViewProps {
@@ -23,9 +24,12 @@ export function AboutView({ onBack }: AboutViewProps) {
       </div>
 
       <section className="surface-card rounded-[32px] p-7 text-center sm:p-10">
-        <div className="mx-auto flex h-20 w-20 items-center justify-center rounded-[24px] bg-gradient-to-br from-[#2563eb] to-[#14b8a6] text-white shadow-xl shadow-teal-600/25">
-          <BookOpen className="h-10 w-10" />
-        </div>
+        <img
+          src={appLogo}
+          alt="لوگوی لغات ۵۰۴"
+          referrerPolicy="no-referrer"
+          className="mx-auto h-22 w-22 rounded-[24px] object-cover shadow-xl shadow-blue-950/25 ring-1 ring-black/5 dark:ring-white/15"
+        />
 
         <h2 className="mt-5 text-2xl font-extrabold text-[var(--card-text)]">
           لغات ۵۰۴

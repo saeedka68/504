@@ -1,4 +1,5 @@
 import { ArrowRight, Moon, Search, Sun } from 'lucide-react';
+import appLogo from '../assets/images/vocabulary_504_logo_1798215719160.jpg';
 
 interface TopBarProps {
   title: string;
@@ -32,7 +33,21 @@ export function TopBar({
             >
               <ArrowRight className="h-5 w-5" />
             </button>
-          ) : null}
+          ) : (
+            <button
+              type="button"
+              onClick={onGoLessons}
+              aria-label="لغات ۵۰۴"
+              className="shrink-0 overflow-hidden rounded-xl shadow-md ring-1 ring-white/25 transition-transform duration-150 hover:scale-105 active:scale-95"
+            >
+              <img
+                src={appLogo}
+                alt="لوگوی لغات ۵۰۴"
+                referrerPolicy="no-referrer"
+                className="h-9 w-9 object-cover"
+              />
+            </button>
+          )}
 
           <button
             type="button"
