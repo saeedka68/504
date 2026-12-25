@@ -1,0 +1,6 @@
+{
+  "name": "Vocabulary 504",
+  "description": "Offline English-Persian vocabulary learning app for 504 Essential Words with lessons 1 to 42, word cards, full details, bilingual search, RTL/LTR layout, and Material 3 dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
